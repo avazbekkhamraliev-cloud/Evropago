@@ -8250,7 +8250,7 @@ html.eg-life-bg,html.eg-life-bg body{background:#0C1838!important;}
 .eg-rv-sum{display:flex;align-items:baseline;gap:6px;white-space:nowrap;}
 .eg-rv-avg{font-size:22px;font-weight:800;background:var(--eg-metal,#E2C08A);-webkit-background-clip:text;background-clip:text;color:transparent;}
 .eg-rv-cnt{font-size:12px;color:var(--mt,#A8B5AC);}
-.eg-rv-cust{font-size:12.5px;color:var(--eg-cream,#F5EFE3);background:rgba(212,175,106,.1);border:1px solid var(--eg-line,rgba(212,175,106,.24));border-radius:10px;padding:7px 10px;margin-bottom:10px;}
+.eg-rv-cust{font-size:12.5px;color:var(--eg-cream,#F5EFE3);padding:0 2px;margin:0 0 6px;opacity:.92;}
 .eg-rv-cust b{color:var(--eg-gold-l,#E8CE96);}
 .eg-rv-card{background:rgba(7,32,25,.55);border:1px solid rgba(212,175,106,.16);border-radius:12px;padding:10px 12px;margin-bottom:8px;}
 .eg-rv-top{display:flex;align-items:center;gap:9px;}
@@ -8295,14 +8295,16 @@ html.eg-life-bg,html.eg-life-bg body{background:#0C1838!important;}
 </div>
 <script>
 (function(){
-  /* Saytga kirganlar soni (Google Analytics: 30 kunda 8 206 faol foydalanuvchi). Faqat haqiqiy son yozing. 0 bo'lsa bu qator ko'rinmaydi. */
-  var EG_CUSTOMERS=8000;
+  /* Saytga kirganlar soni (Google Analytics: 30.06–17.12.2026 da 49 967 faol foydalanuvchi). Faqat haqiqiy son yozing. 0 bo'lsa bu qator ko'rinmaydi. */
+  var EG_CUSTOMERS=49000;
+  /* To'lov qilganlar soni (Avazbek: saytda 303 + Telegram orqali kartaga 320 + WhatsApp orqali 100). 0 bo'lsa qator ko'rinmaydi. */
+  var EG_PAID=700;
   var T={
-    uz:{wh:"Saytda nima bor",w:["Europass CV (rezyume) tayyorlash tugmasi","24 davlat: 70 ta ish sayti va firma (40 tasi rasmiy)","Firibgarni qanday ajratish: belgilar va tekshirish yo'llari"],h:"⭐ Mijozlar fikri",n:" ta fikr",cust:"<b>{n}+</b> kishi EvropaGo saytiga kirgan",add:"+ Fikr qoldirish",more:"Hammasi ({n})",less:"Yopish",empty:"Hali fikr yo'q. Birinchi bo'lib yozing!",
+    uz:{wh:"Saytda nima bor",w:["Europass CV (rezyume) tayyorlash tugmasi","24 davlat: 70 ta ish sayti va firma (40 tasi rasmiy)","Firibgarni qanday ajratish: belgilar va tekshirish yo'llari"],h:"⭐ Mijozlar fikri",n:" ta fikr",cust:"<b>{n}+</b> kishi EvropaGo saytiga kirgan",paid:"<b>{n}+</b> kishi to'liq kirishni olgan",add:"+ Fikr qoldirish",more:"Hammasi ({n})",less:"Yopish",empty:"Hali fikr yo'q. Birinchi bo'lib yozing!",
         mh:"Fikr qoldirish",name:"Ismingiz",ctry:"Qaysi davlat",other:"Boshqa",stars:"Baho",text:"Fikringiz",send:"Yuborish",note:"Fikringiz tekshiruvdan keyin saytda chiqadi",err:"Hammasini to'ldiring",ok:"Rahmat! Tekshiruvdan keyin chiqadi",fail:"Yuborilmadi. Qayta urinib ko'ring"},
-    ru:{wh:"Что есть на сайте",w:["Кнопка для составления резюме Europass","24 страны: 70 сайтов вакансий и фирм (40 — официальные)","Как распознать мошенника: признаки и способы проверки"],h:"⭐ Отзывы клиентов",n:" отз.",cust:"<b>{n}+</b> человек уже посетили сайт EvropaGo",add:"+ Оставить отзыв",more:"Все ({n})",less:"Свернуть",empty:"Отзывов пока нет. Будьте первым!",
+    ru:{wh:"Что есть на сайте",w:["Кнопка для составления резюме Europass","24 страны: 70 сайтов вакансий и фирм (40 — официальные)","Как распознать мошенника: признаки и способы проверки"],h:"⭐ Отзывы клиентов",n:" отз.",cust:"<b>{n}+</b> человек уже посетили сайт EvropaGo",paid:"<b>{n}+</b> человек получили полный доступ",add:"+ Оставить отзыв",more:"Все ({n})",less:"Свернуть",empty:"Отзывов пока нет. Будьте первым!",
         mh:"Оставить отзыв",name:"Ваше имя",ctry:"Страна",other:"Другая",stars:"Оценка",text:"Ваш отзыв",send:"Отправить",note:"Отзыв появится после проверки",err:"Заполните все поля",ok:"Спасибо! Появится после проверки",fail:"Не отправлено. Попробуйте ещё раз"},
-    en:{wh:"What's on the site",w:["Europass CV (résumé) builder button","24 countries: 70 job sites and employers (40 official)","How to spot a scammer: warning signs and how to check"],h:"⭐ Customer reviews",n:" reviews",cust:"<b>{n}+</b> people have visited the EvropaGo site",add:"+ Leave a review",more:"All ({n})",less:"Show less",empty:"No reviews yet. Be the first!",
+    en:{wh:"What's on the site",w:["Europass CV (résumé) builder button","24 countries: 70 job sites and employers (40 official)","How to spot a scammer: warning signs and how to check"],h:"⭐ Customer reviews",n:" reviews",cust:"<b>{n}+</b> people have visited the EvropaGo site",paid:"<b>{n}+</b> people have full access",add:"+ Leave a review",more:"All ({n})",less:"Show less",empty:"No reviews yet. Be the first!",
         mh:"Leave a review",name:"Your name",ctry:"Country",other:"Other",stars:"Rating",text:"Your review",send:"Send",note:"Your review appears after a check",err:"Please fill in all fields",ok:"Thank you! It will appear after a check",fail:"Not sent. Please try again"}
   };
   function L(){return (typeof lang!=="undefined"&&(lang==="ru"||lang==="en"))?lang:"uz";}
@@ -8322,7 +8324,8 @@ html.eg-life-bg,html.eg-life-bg body{background:#0C1838!important;}
     var avg=RV.length?(Math.round(total/RV.length*10)/10).toFixed(1):"";
     h+="<div class='eg-rv-hd'><div class='eg-rv-h'>"+t.h+"</div>"+(RV.length?"<div class='eg-rv-sum'><span class='eg-rv-avg'>"+avg+"</span><span class='eg-rv-cnt'>/ 5 · "+RV.length+t.n+"</span></div>":"")+"</div>";
     h+="<div class='eg-rv-what'><div class='eg-rv-wh'>"+t.wh+"</div>"+t.w.map(function(x){return "<div class='eg-rv-wi'><i>&#10003;</i><span>"+x+"</span></div>";}).join("")+"</div>";
-    if(EG_CUSTOMERS>0)h+="<div class='eg-rv-cust'>"+t.cust.replace("{n}",String(EG_CUSTOMERS).replace(/\B(?=(\d{3})+(?!\d))/g," "))+"</div>";
+    if(EG_CUSTOMERS>0)h+="<div class='eg-rv-cust'>&#128101; "+t.cust.replace("{n}",String(EG_CUSTOMERS).replace(/\B(?=(\d{3})+(?!\d))/g," "))+"</div>";
+    if(EG_PAID>0)h+="<div class='eg-rv-cust'>&#128275; "+t.paid.replace("{n}",String(EG_PAID).replace(/\B(?=(\d{3})+(?!\d))/g," "))+"</div>";
     if(!RV.length)h+="<div class='eg-rv-empty'>"+t.empty+"</div>";
     (open?RV:RV.slice(0,3)).forEach(function(r){h+=card(r);});
     h+="<div class='eg-rv-btns'><button type='button' class='eg-rv-b eg-rv-add' onclick='egRvOpen()'>"+t.add+"</button>"+(RV.length>3?"<button type='button' class='eg-rv-b eg-rv-more' onclick='egRvToggle()'>"+(open?t.less:t.more.replace("{n}",RV.length))+"</button>":"")+"</div>";
@@ -8330,11 +8333,11 @@ html.eg-life-bg,html.eg-life-bg body{background:#0C1838!important;}
   }
   function load(){
     fetch("/api/reviews").then(function(r){return r.json();}).then(function(d){
-      if(!d||!d.ok||!Array.isArray(d.reviews))return;
+      if(!d||!d.ok||!Array.isArray(d.reviews)){RV=RV||[];draw();return;}
       RV=d.reviews.filter(function(r){return r&&r.text&&r.name;});
       RV.sort(function(a,b){return (b.ts||0)-(a.ts||0);});
       draw();
-    }).catch(function(){});
+    }).catch(function(){RV=RV||[];draw();});
   }
   function fillModal(){
     var t=T[L()];
